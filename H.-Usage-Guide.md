@@ -11,9 +11,9 @@ Choose Low, Medium, High, or Custom thread counts. More threads can speed up cra
 
 4. **Main Menu:**
 
-Enter 1 to start cracking a password hash.
+* Enter 1 to start cracking a password hash.
 
-Enter 2 to exit.
+* Enter 2 to exit.
 
 5. *** Select Algorithm & Enter Hash:**
 
