@@ -1,6 +1,6 @@
 1. **Run the Script:**
 
-clatscracker(1.0).py
+clatscracker(x.x).py
 
 2. **Legal & Ethical Disclaimer:**
 A warning message reminds users to adhere to ethical and legal standards.
@@ -11,8 +11,9 @@ Choose Low, Medium, High, or Custom thread counts. More threads can speed up cra
 
 4. **Main Menu:**
 
-1 to start cracking a password hash.
-2 to exit.
+Enter 1 to start cracking a password hash.
+
+Enter 2 to exit.
 
 5. *** Select Algorithm & Enter Hash:**
 
