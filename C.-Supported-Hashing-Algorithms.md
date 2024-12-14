@@ -1,6 +1,6 @@
 ClatsCracker supports the following algorithms:
 
-1. Unsalted Hashes:
+**1. Unsalted Hashes:**
 
 * MD5
 * SHA1
@@ -9,7 +9,7 @@ ClatsCracker supports the following algorithms:
 * SHA3-256
 * Scrypt
 
-2. Salted Hashes:
+**2. Salted Hashes:**
 * Bcrypt
 * Argon2id
 
