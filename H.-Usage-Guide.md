@@ -15,7 +15,7 @@ Choose Low, Medium, High, or Custom thread counts. More threads can speed up cra
 
 * Enter 2 to exit.
 
-5. *** Select Algorithm & Enter Hash:**
+5. **Select Algorithm & Enter Hash:**
 
 Type the algorithm’s name (e.g., sha256) and then paste the hash to be cracked. The script validates the hash’s format.
 
