@@ -5,7 +5,7 @@ ClatsCracker is a powerful, Python-based password cracking tool built for securi
 **Key Features:**
 
 * **Flexible Attacks:** Run dictionary-based or brute-force attempts.
-* **Scalable Performance: **Adjust threads (1–1000) for optimal speed.
+* **Scalable Performance:** Adjust threads (1–1000) for optimal speed.
 * **User-Friendly:** Simple menu-driven interface, clear prompts, and real-time progress.
 * **Ethical Focus:** Prominent disclaimers ensure responsible, lawful use.
 
