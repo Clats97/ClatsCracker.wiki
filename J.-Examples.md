@@ -1,4 +1,4 @@
-Dictionary Attack (MD5):
+**Dictionary Attack (MD5):**
 
 1. Run ClatsCracker and choose Medium resource usage.
 
@@ -12,7 +12,7 @@ Dictionary Attack (MD5):
 
 ClatsCracker tries each password until it finds a match or exhausts the list.
 
-Brute Force Attack (SHA1):
+**Brute Force Attack (SHA1)**:
 
 1. Run ClatsCracker and choose High resource usage.
 
