@@ -7,8 +7,11 @@ Download and install from https://www.python.org/downloads/.
 Run:
 
 _pip install bcrypt argon2-cffi_
+
 _pip install bcrypt_
+
 _pip install psutil_
+
 _pip install pycryptodome_
 
 3. **Other libraries** (hashlib, itertools, string, sys, os, time, threading, concurrent.futures) are included in Python’s standard library.
