@@ -6,7 +6,7 @@ Download and install from https://www.python.org/downloads/.
 
 Run:
 
-_pip install bcrypt argon2-cffi_
+_pip install argon2-cffi_
 
 _pip install bcrypt_
 
