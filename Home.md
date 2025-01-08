@@ -1,6 +1,6 @@
 Welcome to the ClatsCracker wiki!
 
-ClatsCracker is a powerful, Python-based password cracking tool built for security professionals and researchers. It supports eight common hashing algorithms — **MD4, MD5, SHA1, SHA1_v2, SHA224, SHA256, SHA512, SHA3_224, SHA3_256, SHA3_384, SHA3_512, RIPEMD160, BLAKE2_224, CRC32, BCRYPT, ARGON2ID, and SCRYPT** — allowing you to tackle both legacy and modern password protection methods.
+ClatsCracker is a powerful, Python-based password cracking tool built for security professionals and researchers. It supports 17 common hashing algorithms — **MD4, MD5, SHA1, SHA1_v2, SHA224, SHA256, SHA512, SHA3_224, SHA3_256, SHA3_384, SHA3_512, RIPEMD160, BLAKE2_224, CRC32, BCRYPT, ARGON2ID, and SCRYPT** — allowing you to tackle both legacy and modern password protection methods.
 
 **Key Features:**
 
